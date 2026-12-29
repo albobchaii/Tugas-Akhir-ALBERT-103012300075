@@ -1,73 +1,66 @@
 # Klasifikasi Aktivitas Latihan Otot Punggung (TA Albert)
 
+Klasifikasi 3 latihan otot punggung (Lat Pulldown, Seated Cable Row, Bent Over) dari **pola gerakan**, memakai MediaPipe Pose dan tiga model sekuens: **LSTM**, **Bi-LSTM**, dan **ConvLSTM**.
+
 ## Urutan menjalankan
 
 Kernel: **Python (TA Albert)** (`.venv`). Jalankan dari atas ke bawah (*Run All*).
 
 | No | Notebook | Isi | Perkiraan waktu |
 |---|---|---|---|
-| 1 | `1_preprocessing.ipynb` | Video → keypoints → pembersihan → fitur → split subjek → dataset augmentasi | ± 10 menit (MediaPipe dilewati jika keypoints sudah ada) |
-| 2 | `2_training_tanpa_augmentasi.ipynb` | Tuning + training 5 skema dengan data asli | ± 1–1,5 jam |
-| 3 | `3_training_dengan_augmentasi.ipynb` | Training 5 skema dengan data asli + augmentasi, lalu perbandingan dengan notebook 2 | ± 1,5–2 jam |
-| 4 | `4_perbandingan_model.ipynb` | LSTM vs Bi-LSTM vs ConvLSTM pada Skema C & D (tanpa augmentasi) | ± 45–90 menit |
+| 1 | `1_preprocessing.ipynb` | Video → keypoints → pembersihan → fitur Skema A & B → split subjek | ± 10 menit (MediaPipe dilewati jika keypoints sudah ada) |
+| 2 | `2_training.ipynb` | Tuning per fold, training, dan evaluasi **LSTM, Bi-LSTM, ConvLSTM** (3 varian fitur) serta pembanding Logistic Regression, SVM, Random Forest | ± 2–4 jam |
+| 3 | `3_grafik_paper.ipynb` | Grafik hasil untuk paper (akurasi urutan asli vs acak, heatmap per subjek, confusion matrix) | ± 1 menit |
 
-Notebook 3 dan 4 membutuhkan hasil notebook 2 (`results/tanpa_augmentasi/best_config.csv`).
-Progres training dapat dipantau di terminal: `tail -f results/tanpa_augmentasi/progress.log`.
+Notebook 2 membaca fitur hasil notebook 1, dan notebook 3 membaca hasil notebook 2. Progres training dapat dipantau di terminal: `tail -f results/progress.log`.
+
+## Skema fitur
+
+Kedua skema hanya berisi **gerakan**: nilai dikurangi rata-ratanya dalam video (postur dasar hilang), lalu ditambah kecepatan (selisih antar frame).
+
+| Skema | Bahan dasar | Fitur per frame |
+|---|---|---|
+| **A: gerakan koordinat keypoint** | (x, y) 13 keypoints, dipusatkan di pinggul & dibagi panjang badan | 26 perubahan + 26 kecepatan = 52 |
+| **B: gerakan sudut sendi** | 8 sudut sendi (bahu, siku, pinggul, lutut) | 8 perubahan + 8 kecepatan = 16 |
+
+Setiap video di-*resample* menjadi 60 frame. Evaluasi: Leave-One-Subject-Out 10 fold; pada setiap fold, subjek berikutnya menjadi data validasi untuk memilih hyperparameter, sehingga subjek uji tidak ikut menentukan parameter. Setiap model juga diuji dengan tiga varian fitur: gabungan, posisi saja (`d_*`), dan kecepatan saja (`v_*`). Data tanpa augmentasi.
 
 ## Struktur folder
 
 ```
 Tugas Akhir - Albert/
 ├── 1_preprocessing.ipynb
-├── 2_training_tanpa_augmentasi.ipynb
-├── 3_training_dengan_augmentasi.ipynb
-├── 4_perbandingan_model.ipynb
+├── 2_training.ipynb
+├── 3_grafik_paper.ipynb
+├── paper/figures/                gambar hasil notebook 3 (naskah paper tidak di-push)
 │
-├── raw_dataset/                  video asli: <kelas>/<subjek>/*.mp4 (240 video)
+├── raw_dataset/                  video asli: <kelas>/<subjek>/*.mp4 (240 video, tidak di-push)
 ├── models/                       model MediaPipe (pose_landmarker_full.task)
 │
 ├── data/                         dibuat oleh notebook 1
 │   ├── metadata.csv              data setiap video (resolusi, FPS, durasi, file kembar)
 │   ├── keypoints_raw/            33 titik tubuh per frame hasil MediaPipe
 │   ├── keypoints_clean/          setelah interpolasi frame hilang
-│   ├── features/                 DATASET TANPA AUGMENTASI
-│   │   ├── schemeA/              13 keypoints × (x, y, z, v) per frame
-│   │   ├── schemeB/              8 sudut sendi per frame
-│   │   └── index.csv             daftar video, label, subjek
-│   ├── dataset_augmentasi/       DATASET DENGAN AUGMENTASI
-│   │   ├── <kelas>/<video>_asli.csv, _aug1.csv, _aug2.csv
-│   │   └── index.csv             daftar file + augmentasi yang diterapkan
-│   └── splits.json               pembagian subjek (holdout & LOSO)
+│   ├── features/
+│   │   ├── keypoints/            13 keypoints × (x, y, z, visibility) per frame
+│   │   ├── skema_A/              fitur gerakan koordinat keypoint (52 kolom)
+│   │   ├── skema_B/              fitur gerakan sudut sendi (16 kolom)
+│   │   └── index.csv             daftar video, label, subjek, lokasi file
+│   └── splits.json               pembagian subjek (LOSO 10 fold)
 │
 ├── qa/                           bahan pemeriksaan visual (notebook 1)
-│   ├── first_frames/             grid frame pertama per kelas
-│   ├── missing_report.csv        laporan frame hilang per video
-│   ├── overlay/                  video marking keypoints
-│   └── augmented/                video kerangka asli vs augmentasi
+│   ├── first_frames/             grid frame pertama per kelas (tidak di-push)
+│   ├── overlay/                  video marking keypoints (tidak di-push)
+│   └── missing_report.csv        laporan frame hilang per video
 │
-├── results/
-│   ├── tanpa_augmentasi/         hasil notebook 2
-│   ├── dengan_augmentasi/        hasil notebook 3
-│   └── perbandingan_model/       hasil notebook 4 (LSTM, Bi-LSTM, ConvLSTM)
-│       (isi umum setiap folder hasil di atas:)
-│       ├── best_config.csv       konfigurasi hyperparameter terpilih
-│       ├── runs.csv              metrik setiap run (akurasi, presisi, recall, F1)
-│       ├── predictions.csv       prediksi setiap video uji (bahan confusion matrix)
-│       ├── histories.json        loss & akurasi per epoch (bahan learning curve)
-│       ├── baseline.csv          hasil baseline tanpa urutan
-│       ├── summary.csv           ringkasan per skema × mode
-│       ├── figures/              skema_A.png ... skema_D.png, ringkasan_metrik.png, dll.
-│       └── models/               model LSTM holdout (.keras)
-│
-└── arsip/                        notebook & hasil versi lama (tidak dipakai lagi)
+└── results/                      dibuat oleh notebook 2 (ketiga model dalam satu folder)
+    ├── grid_search.csv           hasil tuning setiap fold (fold × model × skema × varian fitur × lr × batch × epoch)
+    ├── runs.csv                  metrik setiap fold dengan konfigurasi terpilih (akurasi, presisi, recall, F1, urutan acak)
+    ├── predictions.csv           prediksi setiap video uji (bahan confusion matrix)
+    ├── histories.json            loss & akurasi per epoch (bahan learning curve)
+    ├── baseline.csv              pembanding Logistic Regression, SVM, Random Forest tanpa urutan
+    ├── summary.csv               ringkasan per model & skema (varian fitur gabungan)
+    ├── ablation.csv              perbandingan varian fitur gabungan, posisi, kecepatan
+    ├── model_comparison.csv      akurasi seluruh model dan pembanding
+    └── figures/                  learning curve, confusion matrix, grafik perbandingan
 ```
-
-## Skema fitur
-
-| Skema | Fitur/frame | Isi |
-|---|---|---|
-| A | 52 | koordinat mentah (x, y, z, visibility) 13 keypoints |
-| A' | 26 | koordinat (x, y) dipusatkan di pinggul, dibagi panjang badan |
-| B | 8 | sudut sendi (Angle Directive Rules) |
-| C | 16 | perubahan sudut terhadap rata-rata video + kecepatan sudut (gerakan saja) |
-| D | 52 | perubahan koordinat A' terhadap rata-rata video + kecepatan (gerakan saja) |

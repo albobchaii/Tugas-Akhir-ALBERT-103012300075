@@ -9,9 +9,21 @@ qa/overlay/
 qa/first_frames/
 qa/snapshots/
 
-# Notebook & hasil versi lama
-arsip/
-
 # File sistem / editor
 .DS_Store
 .vscode/
+
+# File bantu kompilasi LaTeX
+paper/*.log
+paper/*.synctex.gz
+paper/*.aux
+
+# Naskah paper, buku TA, dan dokumen pendukung (tidak dipublikasikan)
+paper/
+buku_ta/
+Jurnal Tugas Akhir/
+IEEE-conference-template-062824/
+*.pdf
+
+# Log progres training
+results/progress.log

@@ -1,0 +1,181 @@
+model,scheme,feature_set,fold,test_subjects,params,accuracy,precision,recall,f1,errors
+Logistic Regression,A,gabungan,loso0,[1],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,gabungan,loso0,[1],{'C': 0.1},0.7083333333333334,0.8444444444444444,0.7083333333333334,0.6763285024154589,7
+Random Forest,A,gabungan,loso0,[1],"{'n_estimators': 100, 'max_depth': None}",0.875,0.9090909090909092,0.875,0.8704453441295547,3
+Logistic Regression,A,gabungan,loso1,[2],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,gabungan,loso1,[2],{'C': 0.1},1.0,1.0,1.0,1.0,0
+Random Forest,A,gabungan,loso1,[2],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,gabungan,loso2,[3],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,gabungan,loso2,[3],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,A,gabungan,loso2,[3],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,gabungan,loso3,[4],{'C': 1},0.782608695652174,0.8717948717948718,0.7619047619047619,0.7354497354497355,5
+SVM,A,gabungan,loso3,[4],{'C': 10},0.8695652173913043,0.8962962962962964,0.8571428571428571,0.8524460289166171,3
+Random Forest,A,gabungan,loso3,[4],"{'n_estimators': 100, 'max_depth': None}",0.8260869565217391,0.8888888888888888,0.8095238095238094,0.7999999999999999,4
+Logistic Regression,A,gabungan,loso4,[5],{'C': 0.1},0.8260869565217391,0.8888888888888888,0.8333333333333334,0.8222222222222223,4
+SVM,A,gabungan,loso4,[5],{'C': 0.1},0.7391304347826086,0.8571428571428571,0.75,0.7090909090909091,6
+Random Forest,A,gabungan,loso4,[5],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,gabungan,loso5,[6],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,gabungan,loso5,[6],{'C': 0.1},1.0,1.0,1.0,1.0,0
+Random Forest,A,gabungan,loso5,[6],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,gabungan,loso6,[7],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,gabungan,loso6,[7],{'C': 10},1.0,1.0,1.0,1.0,0
+Random Forest,A,gabungan,loso6,[7],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,gabungan,loso7,[8],{'C': 0.1},0.6666666666666666,0.47407407407407404,0.6666666666666666,0.545609548167093,8
+SVM,A,gabungan,loso7,[8],{'C': 0.1},0.4583333333333333,0.4444444444444444,0.4583333333333333,0.4444444444444445,13
+Random Forest,A,gabungan,loso7,[8],"{'n_estimators': 100, 'max_depth': None}",0.875,0.9090909090909092,0.875,0.8704453441295547,3
+Logistic Regression,A,gabungan,loso8,[9],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,gabungan,loso8,[9],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,A,gabungan,loso8,[9],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,gabungan,loso9,[10],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,gabungan,loso9,[10],{'C': 1},0.75,0.8571428571428571,0.75,0.709090909090909,6
+Random Forest,A,gabungan,loso9,[10],"{'n_estimators': 300, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,posisi,loso0,[1],{'C': 0.1},0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+SVM,A,posisi,loso0,[1],{'C': 1},0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Random Forest,A,posisi,loso0,[1],"{'n_estimators': 100, 'max_depth': None}",0.8333333333333334,0.8888888888888888,0.8333333333333334,0.8222222222222223,4
+Logistic Regression,A,posisi,loso1,[2],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,posisi,loso1,[2],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,A,posisi,loso1,[2],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,posisi,loso2,[3],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,posisi,loso2,[3],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,A,posisi,loso2,[3],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,posisi,loso3,[4],{'C': 0.1},0.6956521739130435,0.5111111111111111,0.6666666666666666,0.5652173913043478,7
+SVM,A,posisi,loso3,[4],{'C': 10},0.7391304347826086,0.8571428571428571,0.7142857142857143,0.6590909090909091,6
+Random Forest,A,posisi,loso3,[4],"{'n_estimators': 100, 'max_depth': None}",0.8260869565217391,0.8888888888888888,0.8095238095238094,0.7999999999999999,4
+Logistic Regression,A,posisi,loso4,[5],{'C': 0.1},0.8695652173913043,0.9090909090909092,0.875,0.8704453441295547,3
+SVM,A,posisi,loso4,[5],{'C': 0.1},0.7391304347826086,0.7555555555555555,0.75,0.746031746031746,6
+Random Forest,A,posisi,loso4,[5],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,posisi,loso5,[6],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,posisi,loso5,[6],{'C': 0.1},0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Random Forest,A,posisi,loso5,[6],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,posisi,loso6,[7],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,posisi,loso6,[7],{'C': 10},1.0,1.0,1.0,1.0,0
+Random Forest,A,posisi,loso6,[7],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,posisi,loso7,[8],{'C': 0.1},0.6666666666666666,0.47407407407407404,0.6666666666666666,0.545609548167093,8
+SVM,A,posisi,loso7,[8],{'C': 0.1},0.5833333333333334,0.5485347985347985,0.5833333333333334,0.5444444444444445,10
+Random Forest,A,posisi,loso7,[8],"{'n_estimators': 100, 'max_depth': None}",0.6666666666666666,0.44755244755244755,0.6666666666666666,0.5346700083542189,8
+Logistic Regression,A,posisi,loso8,[9],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,posisi,loso8,[9],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,A,posisi,loso8,[9],"{'n_estimators': 100, 'max_depth': None}",0.9130434782608695,0.9333333333333332,0.9047619047619048,0.9074074074074074,2
+Logistic Regression,A,posisi,loso9,[10],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,posisi,loso9,[10],{'C': 1},0.9166666666666666,0.9333333333333332,0.9166666666666666,0.9153439153439153,2
+Random Forest,A,posisi,loso9,[10],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,kecepatan,loso0,[1],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,kecepatan,loso0,[1],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,A,kecepatan,loso0,[1],"{'n_estimators': 100, 'max_depth': None}",0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Logistic Regression,A,kecepatan,loso1,[2],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,kecepatan,loso1,[2],{'C': 0.1},0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Random Forest,A,kecepatan,loso1,[2],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,kecepatan,loso2,[3],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,kecepatan,loso2,[3],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,A,kecepatan,loso2,[3],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,kecepatan,loso3,[4],{'C': 1},0.8695652173913043,0.9090909090909092,0.8571428571428571,0.8564593301435407,3
+SVM,A,kecepatan,loso3,[4],{'C': 10},0.9565217391304348,0.9629629629629629,0.9523809523809524,0.9547511312217195,1
+Random Forest,A,kecepatan,loso3,[4],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,kecepatan,loso4,[5],{'C': 0.1},0.9130434782608695,0.9333333333333332,0.9166666666666666,0.9153439153439153,2
+SVM,A,kecepatan,loso4,[5],{'C': 0.1},0.7391304347826086,0.8148148148148149,0.75,0.6916666666666668,6
+Random Forest,A,kecepatan,loso4,[5],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,kecepatan,loso5,[6],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,kecepatan,loso5,[6],{'C': 0.1},1.0,1.0,1.0,1.0,0
+Random Forest,A,kecepatan,loso5,[6],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,kecepatan,loso6,[7],{'C': 10},1.0,1.0,1.0,1.0,0
+SVM,A,kecepatan,loso6,[7],{'C': 10},1.0,1.0,1.0,1.0,0
+Random Forest,A,kecepatan,loso6,[7],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,kecepatan,loso7,[8],{'C': 0.1},0.625,0.46296296296296297,0.625,0.5258467023172906,9
+SVM,A,kecepatan,loso7,[8],{'C': 0.1},0.4166666666666667,0.42424242424242425,0.4166666666666667,0.4163742690058479,14
+Random Forest,A,kecepatan,loso7,[8],"{'n_estimators': 100, 'max_depth': None}",0.625,0.43846153846153846,0.625,0.5132275132275131,9
+Logistic Regression,A,kecepatan,loso8,[9],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,kecepatan,loso8,[9],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,A,kecepatan,loso8,[9],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,A,kecepatan,loso9,[10],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,A,kecepatan,loso9,[10],{'C': 10},0.7083333333333334,0.8444444444444444,0.7083333333333334,0.639291465378422,7
+Random Forest,A,kecepatan,loso9,[10],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso0,[1],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,gabungan,loso0,[1],{'C': 0.1},0.5,0.4444444444444444,0.5,0.4666666666666666,12
+Random Forest,B,gabungan,loso0,[1],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso1,[2],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,gabungan,loso1,[2],{'C': 0.1},0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Random Forest,B,gabungan,loso1,[2],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso2,[3],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,gabungan,loso2,[3],{'C': 0.1},1.0,1.0,1.0,1.0,0
+Random Forest,B,gabungan,loso2,[3],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso3,[4],{'C': 1},0.9565217391304348,0.9629629629629629,0.9523809523809524,0.9547511312217195,1
+SVM,B,gabungan,loso3,[4],{'C': 10},0.8695652173913043,0.8962962962962964,0.8571428571428571,0.8524460289166171,3
+Random Forest,B,gabungan,loso3,[4],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso4,[5],{'C': 0.1},0.9565217391304348,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+SVM,B,gabungan,loso4,[5],{'C': 0.1},0.5652173913043478,0.6527777777777778,0.5833333333333334,0.5524322169059012,10
+Random Forest,B,gabungan,loso4,[5],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso5,[6],{'C': 0.1},0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+SVM,B,gabungan,loso5,[6],{'C': 10},0.5833333333333334,0.5944444444444444,0.5833333333333334,0.5438498699368265,10
+Random Forest,B,gabungan,loso5,[6],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso6,[7],{'C': 0.1},0.875,0.9090909090909092,0.875,0.8704453441295547,3
+SVM,B,gabungan,loso6,[7],{'C': 10},1.0,1.0,1.0,1.0,0
+Random Forest,B,gabungan,loso6,[7],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso7,[8],{'C': 0.1},0.7083333333333334,0.8444444444444444,0.7083333333333334,0.639291465378422,7
+SVM,B,gabungan,loso7,[8],{'C': 1},0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6121212121212121,8
+Random Forest,B,gabungan,loso7,[8],"{'n_estimators': 100, 'max_depth': None}",0.8333333333333334,0.8888888888888888,0.8333333333333334,0.8222222222222223,4
+Logistic Regression,B,gabungan,loso8,[9],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,gabungan,loso8,[9],{'C': 0.1},0.8260869565217391,0.8629629629629628,0.8154761904761904,0.81540899187958,4
+Random Forest,B,gabungan,loso8,[9],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,gabungan,loso9,[10],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,gabungan,loso9,[10],{'C': 0.1},0.9166666666666666,0.9333333333333332,0.9166666666666666,0.9153439153439153,2
+Random Forest,B,gabungan,loso9,[10],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,posisi,loso0,[1],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,posisi,loso0,[1],{'C': 0.1},0.6666666666666666,0.5,0.6666666666666666,0.5555555555555555,8
+Random Forest,B,posisi,loso0,[1],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,posisi,loso1,[2],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,posisi,loso1,[2],{'C': 0.1},0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Random Forest,B,posisi,loso1,[2],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,posisi,loso2,[3],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,posisi,loso2,[3],{'C': 1},1.0,1.0,1.0,1.0,0
+Random Forest,B,posisi,loso2,[3],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,posisi,loso3,[4],{'C': 1},0.9565217391304348,0.9629629629629629,0.9523809523809524,0.9547511312217195,1
+SVM,B,posisi,loso3,[4],{'C': 10},0.9565217391304348,0.9629629629629629,0.9523809523809524,0.9547511312217195,1
+Random Forest,B,posisi,loso3,[4],"{'n_estimators': 100, 'max_depth': None}",0.9565217391304348,0.9583333333333334,0.9583333333333334,0.9555555555555556,1
+Logistic Regression,B,posisi,loso4,[5],{'C': 0.1},0.9565217391304348,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+SVM,B,posisi,loso4,[5],{'C': 1},0.782608695652174,0.8121212121212121,0.7916666666666666,0.7754985754985754,5
+Random Forest,B,posisi,loso4,[5],"{'n_estimators': 300, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,posisi,loso5,[6],{'C': 0.1},0.9166666666666666,0.9333333333333332,0.9166666666666666,0.9153439153439153,2
+SVM,B,posisi,loso5,[6],{'C': 0.1},0.875,0.8857142857142857,0.875,0.8740740740740741,3
+Random Forest,B,posisi,loso5,[6],"{'n_estimators': 100, 'max_depth': None}",0.875,0.9090909090909092,0.875,0.8704453441295547,3
+Logistic Regression,B,posisi,loso6,[7],{'C': 10},1.0,1.0,1.0,1.0,0
+SVM,B,posisi,loso6,[7],{'C': 10},1.0,1.0,1.0,1.0,0
+Random Forest,B,posisi,loso6,[7],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,posisi,loso7,[8],{'C': 0.1},0.75,0.8571428571428571,0.75,0.7090909090909091,6
+SVM,B,posisi,loso7,[8],{'C': 0.1},0.7916666666666666,0.8717948717948718,0.7916666666666666,0.7691197691197691,5
+Random Forest,B,posisi,loso7,[8],"{'n_estimators': 100, 'max_depth': None}",0.9166666666666666,0.9333333333333332,0.9166666666666666,0.9153439153439153,2
+Logistic Regression,B,posisi,loso8,[9],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,posisi,loso8,[9],{'C': 0.1},1.0,1.0,1.0,1.0,0
+Random Forest,B,posisi,loso8,[9],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,posisi,loso9,[10],{'C': 0.1},1.0,1.0,1.0,1.0,0
+SVM,B,posisi,loso9,[10],{'C': 10},1.0,1.0,1.0,1.0,0
+Random Forest,B,posisi,loso9,[10],"{'n_estimators': 100, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,kecepatan,loso0,[1],{'C': 10},0.7083333333333334,0.746031746031746,0.7083333333333334,0.6747474747474748,7
+SVM,B,kecepatan,loso0,[1],{'C': 0.1},0.7083333333333334,0.8444444444444444,0.7083333333333334,0.639291465378422,7
+Random Forest,B,kecepatan,loso0,[1],"{'n_estimators': 100, 'max_depth': None}",0.9166666666666666,0.9212962962962963,0.9166666666666666,0.9165032679738562,2
+Logistic Regression,B,kecepatan,loso1,[2],{'C': 0.1},0.75,0.7555555555555555,0.75,0.746031746031746,6
+SVM,B,kecepatan,loso1,[2],{'C': 1},0.6666666666666666,0.5,0.6666666666666666,0.5555555555555555,8
+Random Forest,B,kecepatan,loso1,[2],"{'n_estimators': 100, 'max_depth': None}",0.7083333333333334,0.708994708994709,0.7083333333333334,0.7071895424836602,7
+Logistic Regression,B,kecepatan,loso2,[3],{'C': 0.1},0.9130434782608695,0.9259259259259259,0.9166666666666666,0.9107142857142857,2
+SVM,B,kecepatan,loso2,[3],{'C': 10},0.8695652173913043,0.9,0.875,0.8642533936651584,3
+Random Forest,B,kecepatan,loso2,[3],"{'n_estimators': 300, 'max_depth': None}",1.0,1.0,1.0,1.0,0
+Logistic Regression,B,kecepatan,loso3,[4],{'C': 10},0.6956521739130435,0.48677248677248675,0.6666666666666666,0.5561497326203209,7
+SVM,B,kecepatan,loso3,[4],{'C': 1},0.7391304347826086,0.8571428571428571,0.7142857142857143,0.6590909090909091,6
+Random Forest,B,kecepatan,loso3,[4],"{'n_estimators': 100, 'max_depth': None}",0.8260869565217391,0.872053872053872,0.8095238095238094,0.7944272445820433,4
+Logistic Regression,B,kecepatan,loso4,[5],{'C': 0.1},0.8695652173913043,0.9090909090909092,0.875,0.8704453441295547,3
+SVM,B,kecepatan,loso4,[5],{'C': 10},0.8695652173913043,0.8783068783068783,0.875,0.8745098039215686,3
+Random Forest,B,kecepatan,loso4,[5],"{'n_estimators': 300, 'max_depth': None}",0.6521739130434783,0.5,0.6666666666666666,0.5555555555555555,8
+Logistic Regression,B,kecepatan,loso5,[6],{'C': 1},1.0,1.0,1.0,1.0,0
+SVM,B,kecepatan,loso5,[6],{'C': 1},0.6666666666666666,0.6777777777777777,0.6666666666666666,0.6096618357487923,8
+Random Forest,B,kecepatan,loso5,[6],"{'n_estimators': 100, 'max_depth': None}",0.8333333333333334,0.8444444444444444,0.8333333333333334,0.8306878306878307,4
+Logistic Regression,B,kecepatan,loso6,[7],{'C': 0.1},0.75,0.8571428571428571,0.75,0.709090909090909,6
+SVM,B,kecepatan,loso6,[7],{'C': 10},1.0,1.0,1.0,1.0,0
+Random Forest,B,kecepatan,loso6,[7],"{'n_estimators': 100, 'max_depth': None}",0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Logistic Regression,B,kecepatan,loso7,[8],{'C': 0.1},0.5833333333333334,0.5944444444444444,0.5833333333333334,0.5438498699368265,10
+SVM,B,kecepatan,loso7,[8],{'C': 1},0.6666666666666666,0.6777777777777777,0.6666666666666666,0.6096618357487923,8
+Random Forest,B,kecepatan,loso7,[8],"{'n_estimators': 100, 'max_depth': None}",0.75,0.7777777777777778,0.75,0.7333333333333334,6
+Logistic Regression,B,kecepatan,loso8,[9],{'C': 0.1},0.9565217391304348,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+SVM,B,kecepatan,loso8,[9],{'C': 0.1},0.782608695652174,0.8222222222222223,0.7738095238095237,0.7740146563675975,5
+Random Forest,B,kecepatan,loso8,[9],"{'n_estimators': 300, 'max_depth': None}",0.9565217391304348,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Logistic Regression,B,kecepatan,loso9,[10],{'C': 10},1.0,1.0,1.0,1.0,0
+SVM,B,kecepatan,loso9,[10],{'C': 0.1},0.9583333333333334,0.9629629629629629,0.9583333333333334,0.9581699346405229,1
+Random Forest,B,kecepatan,loso9,[10],"{'n_estimators': 300, 'max_depth': None}",1.0,1.0,1.0,1.0,0

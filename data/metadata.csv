@@ -70,7 +70,7 @@ lpd9_04,Lat_Pulldown,0,9,4,raw_dataset/Lat_Pulldown/lpd_09/lpd9_04.mp4,1080,1920
 lpd9_05,Lat_Pulldown,0,9,5,raw_dataset/Lat_Pulldown/lpd_09/lpd9_05.mp4,1080,1920,portrait,30.0,65,2.167,65,30732dcf48c2f81bc8d6f6e060cb886e,
 lpd9_06,Lat_Pulldown,0,9,6,raw_dataset/Lat_Pulldown/lpd_09/lpd9_06.mp4,1080,1920,portrait,30.0,67,2.233,67,ec794901f67c7338a65642e1f716434f,
 lpd9_07,Lat_Pulldown,0,9,7,raw_dataset/Lat_Pulldown/lpd_09/lpd9_07.mp4,1080,1920,portrait,30.0,67,2.233,67,fc4f5091701d97c622f91d0eb3b67183,
-lpd9_08,Lat_Pulldown,0,9,8,raw_dataset/Lat_Pulldown/lpd_09/lpd9_08.mp4,1080,1920,portrait,30.0,78,2.6,78,fe002790ab7648912f5f048e2dc441d4,lpd8_08
+lpd9_08,Lat_Pulldown,0,9,8,raw_dataset/Lat_Pulldown/lpd_09/lpd9_08.mp4,1080,1920,portrait,30.0,67,2.233,67,fc4f5091701d97c622f91d0eb3b67183,lpd9_07
 lpd10_01,Lat_Pulldown,0,10,1,raw_dataset/Lat_Pulldown/lpd_10/lpd10_01.mp4,1080,1920,portrait,30.0,90,3.0,90,f07dcaf0459c2f3d4f49f34de0d86774,
 lpd10_02,Lat_Pulldown,0,10,2,raw_dataset/Lat_Pulldown/lpd_10/lpd10_02.mp4,1080,1920,portrait,30.0,74,2.467,74,8502973f076c5cd1efe2aa100d3174ba,
 lpd10_03,Lat_Pulldown,0,10,3,raw_dataset/Lat_Pulldown/lpd_10/lpd10_03.mp4,1080,1920,portrait,30.0,71,2.367,71,034c4459bf12ce6f0dec0d950634131c,

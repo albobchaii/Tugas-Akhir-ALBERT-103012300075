@@ -1,0 +1,9 @@
+scheme,A,A,A,B,B,B
+feature_set,gabungan,posisi,kecepatan,gabungan,posisi,kecepatan
+model,,,,,,
+Bi-LSTM,100.0,100.0,99.58,100.0,100.0,100.0
+ConvLSTM,100.0,99.58,99.13,100.0,100.0,100.0
+LSTM,99.57,99.58,100.0,98.75,99.58,99.58
+Logistic Regression,92.75,91.9,94.08,94.55,95.8,82.26
+Random Forest,95.76,92.39,95.83,98.33,97.48,86.01
+SVM,85.25,88.95,87.79,78.86,90.31,79.28
