@@ -34,7 +34,7 @@ Tugas Akhir - Albert/
 ├── 3_grafik_paper.ipynb
 ├── paper/figures/                gambar hasil notebook 3 (naskah paper tidak di-push)
 │
-├── raw_dataset/                  video asli: <kelas>/<subjek>/*.mp4 (240 video, tidak di-push)
+├── raw_dataset/                  video asli: <kelas>/<subjek>/*.mp4 (240 video)
 ├── models/                       model MediaPipe (pose_landmarker_full.task)
 │
 ├── data/                         dibuat oleh notebook 1
@@ -49,8 +49,8 @@ Tugas Akhir - Albert/
 │   └── splits.json               pembagian subjek (LOSO 10 fold)
 │
 ├── qa/                           bahan pemeriksaan visual (notebook 1)
-│   ├── first_frames/             grid frame pertama per kelas (tidak di-push)
-│   ├── overlay/                  video marking keypoints (tidak di-push)
+│   ├── first_frames/             grid frame pertama per kelas
+│   ├── overlay/                  video marking keypoints
 │   └── missing_report.csv        laporan frame hilang per video
 │
 └── results/                      dibuat oleh notebook 2 (ketiga model dalam satu folder)
